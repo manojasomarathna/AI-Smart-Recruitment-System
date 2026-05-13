@@ -1,0 +1,37 @@
+# Server
+server.port=8080
+
+# Database
+spring.datasource.url=jdbc:mariadb://localhost:3306/recruitment_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
+spring.datasource.username=root
+spring.datasource.password=
+spring.datasource.driver-class-name=org.mariadb.jdbc.Driver
+
+# JPA
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MariaDBDialect
+
+# JWT
+app.jwt.secret=your_super_secret_jwt_key_minimum_256_bits_long_here
+app.jwt.expiration=86400000
+
+# File Upload
+spring.servlet.multipart.max-file-size=10MB
+spring.servlet.multipart.max-request-size=10MB
+app.upload.dir=uploads/resumes
+
+# OpenAI
+openai.api.key=your_openai_api_key_here
+openai.model=gpt-3.5-turbo
+
+# Mail (Gmail SMTP)
+spring.mail.host=smtp.gmail.com
+spring.mail.port=587
+spring.mail.username=your_email@gmail.com
+spring.mail.password=your_app_password
+spring.mail.properties.mail.smtp.auth=true
+spring.mail.properties.mail.smtp.starttls.enable=true
+
+# CORS
+app.cors.allowed-origins=http://localhost:3000,http://localhost:5173
